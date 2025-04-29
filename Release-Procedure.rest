@@ -1,0 +1,30 @@
+errbot-backend-slackv3 release procedure
+========================================================================
+
+The below steps outline the actions required to perform a successful release.
+
+Pre Release
+------------------------------------------------------------------------
+
+- Check all required pull requests have been merged.  Each merge **must** have the following information:
+
+  - Code updates along with relivant tests.
+  - An entry in the changelog using the semver format, issue id and author.
+  - Documentation updates related to the change.
+
+Release
+------------------------------------------------------------------------
+
+- Build and publish documentation.
+- Build and publish python package.
+- Create github release in slackv3 repository.
+- Update errbot core to use latest release.
+
+  - As of writing, the slackv3 version is included in `setup.py` in the `errbot repository <https://github.com/errbotio/errbot/blob/b903fe2f2bd9d99b4224be2c0e6d3a8b32485ba8/setup.py#L111-L112>`_
+
+Post Release
+------------------------------------------------------------------------
+
+- Check the published `documentation <https://err-backend-slackv3.readthedocs.io/en/latest/>`_ on read the docs.
+- Check the published `package <https://pypi.org/project/errbot-backend-slackv3/>`_ on pypi.
+- Check the github `release <https://github.com/errbotio/err-backend-slackv3/releases>`_.
